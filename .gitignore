@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+
+data/
+features/
+outputs/
+test1/
+
+NLP703_Assessments_and_Rubrics.pdf
+plan.md
+
+E4/best_model.pth

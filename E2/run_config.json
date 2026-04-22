@@ -1,0 +1,25 @@
+{
+  "experiment": "E2",
+  "method": "LFCC-stat + XGBoost",
+  "feature_dim": 120,
+  "xgboost_params": {
+    "n_estimators": 300,
+    "max_depth": 6,
+    "learning_rate": 0.05,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "scale_pos_weight": 0.11315789473684211,
+    "random_state": 42,
+    "n_jobs": -1,
+    "early_stopping_rounds": 30
+  },
+  "best_iteration": 299,
+  "scaler": "StandardScaler (fit on train)",
+  "scaler_path": "C:\\Users\\17811\\Desktop\\NLP\\E2\\standard_scaler.joblib",
+  "train_samples": 25380,
+  "dev_samples": 24844,
+  "eval_samples": 71237,
+  "training_time_seconds": 3.19
+}
