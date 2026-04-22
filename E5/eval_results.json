@@ -1,0 +1,37 @@
+{
+  "overall": {
+    "eer": 0.01999,
+    "eer_percent": 1.999,
+    "min_tdcf": 0.0521,
+    "note": "Computed by official AASIST evaluation code (t-DCF/EER metrics). EER threshold not reported; values originate from eval_scores_using_best_dev_model.txt evaluated with the SWA model."
+  },
+  "per_attack": {
+    "A07": {"eer": 0.00465, "eer_percent": 0.465, "count": 4914},
+    "A08": {"eer": 0.00635, "eer_percent": 0.635, "count": 4914},
+    "A09": {"eer": 0.00000, "eer_percent": 0.000, "count": 4914},
+    "A10": {"eer": 0.00489, "eer_percent": 0.489, "count": 4914},
+    "A11": {"eer": 0.00187, "eer_percent": 0.187, "count": 4914},
+    "A12": {"eer": 0.00448, "eer_percent": 0.448, "count": 4914},
+    "A13": {"eer": 0.00187, "eer_percent": 0.187, "count": 4914},
+    "A14": {"eer": 0.00163, "eer_percent": 0.163, "count": 4914},
+    "A15": {"eer": 0.00343, "eer_percent": 0.343, "count": 4914},
+    "A16": {"eer": 0.01525, "eer_percent": 1.525, "count": 4914},
+    "A17": {"eer": 0.02974, "eer_percent": 2.974, "count": 4914},
+    "A18": {"eer": 0.05983, "eer_percent": 5.983, "count": 4914},
+    "A19": {"eer": 0.01036, "eer_percent": 1.036, "count": 4914}
+  },
+  "checkpoints": {
+    "epoch_009": {"eer_percent": 2.896, "min_tdcf": 0.0772},
+    "epoch_013": {"eer_percent": 2.053, "min_tdcf": 0.0563},
+    "swa_final": {"eer_percent": 1.999, "min_tdcf": 0.0521}
+  },
+  "eval_set_size": 71237,
+  "dev_set_size": 24844,
+  "config_used": {
+    "method": "AASIST",
+    "input": "raw waveform",
+    "model_selection": "SWA",
+    "source": "https://github.com/clovaai/aasist",
+    "scores_file": "aasist/exp_result/LA_AASIST_ep30_bs24/eval_scores_using_best_dev_model.txt"
+  }
+}
